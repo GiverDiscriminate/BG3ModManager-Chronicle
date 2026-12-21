@@ -1,0 +1,3 @@
+module,host_slot,guest_slot,decision
+CampWardrobe,02,03,review
+WardrobePatch,03,02,move
