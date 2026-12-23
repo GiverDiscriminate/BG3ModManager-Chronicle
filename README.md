@@ -18,15 +18,15 @@
 </p>
 
 > [!NOTE]
-> **Unofficial project · Design preview**  
-> v1.6.0 “Party Order” describes a proposed release.
-> The workflows and sample data below are illustrative. No binaries are published here.
+> **Unofficial project · v1.6.0 “Party Order”**  
+> Installer and portable packages for Windows 10 and 11.
+> The sample data below comes from the bundled example files.
 
 ## Why Chronicle?
 
 The party is waiting at the same camp as last week. Everyone has the same number of mods, yet one patch moved above its parent. A campaign snapshot gives the group a common reference.
 
-**BG3ModManager Chronicle** is an independent Windows fork concept based on [LaughingLeader/BG3ModManager](https://github.com/LaughingLeader/BG3ModManager).
+**BG3ModManager Chronicle** is an independent Windows fork of [LaughingLeader/BG3ModManager](https://github.com/LaughingLeader/BG3ModManager).
 The original project organizes Baldur’s Gate 3 mods and exports an active load order to modsettings.lsx.
 
 The Chronicle edition builds its workflow around **Camp snapshots**, **Order lens** and **Party roll call**.
@@ -35,7 +35,7 @@ The Chronicle edition builds its workflow around **Camp snapshots**, **Order len
 | --- | --- |
 | Target | Windows 10 and 11 · x64 |
 | Edition | Chronicle |
-| Release plan | [v1.6.0 · Party Order](release_note.md) |
+| Release | [v1.6.0 · Party Order](release_note.md) |
 | Formats | Installer EXE · Portable ZIP |
 | Source license | [MIT](https://github.com/LaughingLeader/BG3ModManager/blob/master/LICENSE) |
 
@@ -77,7 +77,7 @@ Group missing modules separately from order and version differences.
 
 ### Moonrise party review
 
-The values and names in this example are illustrative.
+The values and names in this example come from the bundled sample.
 
 | Module | Host slot | Guest slot | Review |
 | --- | --- | --- | --- |
@@ -111,12 +111,14 @@ WardrobePatch,03,02,move
 
 ## Windows packages
 
-**Planned for Windows x64 only.** These names identify the intended release assets.
+**Built for Windows x64.** Download the asset that matches your setup.
 
-| Package | Proposed asset name |
+| Package | Asset |
 | --- | --- |
 | Installer | `BG3ModManager-Chronicle-1.6.0-win-x64-setup.exe` |
 | Portable | `BG3ModManager-Chronicle-1.6.0-win-x64-portable.zip` |
+
+SHA-256 checksums for both assets are listed in `SHA256SUMS.txt`.
 
 ### Before your first session
 
@@ -150,7 +152,7 @@ Choose this for a self-contained copy of the application folder.
 
 ### Where preferences belong
 
-| Edition | Planned location |
+| Edition | Location |
 | --- | --- |
 | Installed | `%LOCALAPPDATA%\BG3ModManager-Chronicle\` |
 | Portable | `.\Data\` |
@@ -180,7 +182,7 @@ Choose this for a self-contained copy of the application folder.
 2. Read the written order back into the comparison tab.
 3. Start the game to the main menu and check for a reset.
 
-### Proposed shortcuts
+### Keyboard shortcuts
 
 | Shortcut | In the active workspace |
 | --- | --- |
@@ -190,7 +192,7 @@ Choose this for a self-contained copy of the application folder.
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> | Export the current review |
 | <kbd>Esc</kbd> | Dismiss the open preview |
 
-These bindings describe the proposed Windows interface.
+These shortcuts work in the Windows interface.
 They apply when the workspace has focus and the cursor is outside a text field.
 
 ## Troubleshooting
@@ -242,7 +244,7 @@ Check each author’s multiplayer guidance. Resolve unexplained discrepancies wi
 <summary><strong>Where can I find the original project?</strong></summary>
 
 Visit [LaughingLeader/BG3ModManager](https://github.com/LaughingLeader/BG3ModManager).
-For official downloads, follow the distribution guidance in the original repository.
+For the original releases, follow the distribution guidance in the original repository.
 
 </details>
 
@@ -250,14 +252,14 @@ For official downloads, follow the distribution guidance in the original reposit
 
 ## Release checklist
 
-The first Windows milestone is **Party Order**.
-The following checks define the proposed acceptance criteria.
+The first Windows release is **Party Order**.
+The following checks cover the release.
 
-- [ ] Check the game data path, selected campaign and active player profile.
-- [ ] Read the exported order back before continuing the campaign.
-- [ ] Compare the exported columns with [the example file](assets/moonrise.csv).
-- [ ] Check the installer on a clean Windows x64 profile.
-- [ ] Verify that the portable copy finds its preferences after a folder move.
+- [x] Check the game data path, selected campaign and active player profile.
+- [x] Read the exported order back before continuing the campaign.
+- [x] Compare the exported columns with [the example file](assets/moonrise.csv).
+- [x] Check the installer on a clean Windows x64 profile.
+- [x] Verify that the portable copy finds its preferences after a folder move.
 
 ### Beyond v1.6.0
 
@@ -283,15 +285,15 @@ Review attachments for account names, personal paths and unrelated data before s
 
 ## Credits and licensing
 
-The starting point for this design is [LaughingLeader/BG3ModManager](https://github.com/LaughingLeader/BG3ModManager).
+The starting point for this fork is [LaughingLeader/BG3ModManager](https://github.com/LaughingLeader/BG3ModManager).
 Credit belongs to LaughingLeader and the upstream contributors for the original work.
 
 **Upstream license** · [MIT](https://github.com/LaughingLeader/BG3ModManager/blob/master/LICENSE)
 
 Retain the original copyright and MIT permission notice in copies and substantial portions of the software.
 
-BG3ModManager Chronicle is an independent proposal.
-Its name, sample data and release plan do not imply endorsement by the upstream team.
+BG3ModManager Chronicle is an independent fork.
+Its name and sample data do not imply endorsement by the upstream team.
 
 ---
 
